@@ -1,0 +1,21 @@
+LETBAKAN VIDEO EDUKASI DI SINI
+================================
+
+Nama file yang dipakai aplikasi (lihat juga src/constants/assets.ts):
+
+  edukasi-perut-gender.mp4
+  edukasi-garuk-perut.mp4
+  edukasi-bunuh-hewan.mp4
+  edukasi-handuk-leher.mp4
+  edukasi-bawa-peniti.mp4
+  edukasi-ambang-pintu.mp4
+  edukasi-ikan-bau-amis.mp4
+  edukasi-prematur-normal.mp4
+  edukasi-usia-dini.mp4
+  edukasi-usia-40.mp4
+  edukasi-rawat-bayi.mp4
+
+Selama file belum ada, halaman detail edukasi otomatis menampilkan
+thumbnail placeholder dari folder ../images/ (dengan tombol play).
+Setelah file .mp4 ditaruh dengan nama di atas, halaman akan otomatis
+memakainya setelah di-refresh — tidak perlu mengubah kode.
