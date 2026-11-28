@@ -77,7 +77,7 @@ const handleCardClick = (id: string) => {
                 v-if="PHOTO_PATHS.edukasiPhotos[item.id]"
                 :src="PHOTO_PATHS.edukasiPhotos[item.id]"
                 :alt="item.title"
-                class="w-full h-full object-cover"
+                class="w-full h-full object-cover scale-[1.75]"
               />
               <!-- Wadah Placeholder Foto Murni (Bukan Video) -->
               <div
